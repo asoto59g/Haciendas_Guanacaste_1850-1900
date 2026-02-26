@@ -1,4 +1,4 @@
-# Visor geografico de Haciendas de Guanacaste 1850-19000
+# Visor geografico de Haciendas de Guanacaste 1850-1900
 
 ## Dar clic en siguiente link
 (https://asoto59g.github.io/Haciendas_Guanacaste_1850-1900/)
