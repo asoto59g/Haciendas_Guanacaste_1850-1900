@@ -1,3 +1,5 @@
+# Mapa tomado de libro "La hacienda ganadera en Guanacaste" de Wilder Gerardo Sequeira Ruiz, 1985, EUNED
+
 # Visor geografico de Haciendas de Guanacaste 1850-1900
 
 ## Dar clic en siguiente link
